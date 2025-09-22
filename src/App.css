@@ -1,0 +1,27 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+:root {
+  /* Primary Colors */
+  --color-deep-blue: #0b3d91;
+  --color-navy-blue: #1a4d7a;
+  --color-emerald-green: #28a745;
+
+  /* Secondary / Accent Colors */
+  --color-sky-blue: #5bc0eb;
+  --color-gold: #ffc107;
+  --color-light-gray: #f1f3f6;
+
+  /* Neutral / Text Colors */
+  --color-dark-gray: #343a40;
+  --color-medium-gray: #6c757d;
+  --color-white: #ffffff;
+}
+
+body {
+  background-color: var(--color-light-gray);
+}
